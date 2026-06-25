@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Liquidación de Sueldos</title>
+    <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+    <div class="contenedor">
+    <h1>Liquidación de Sueldos</h1>
+
+    <div class="formulario">
+        <h2>Ingresar Empleado</h2>
+
+        <input type="text" id="nombre" placeholder="Nombre y Apellido">
+
+        <select id="categoria">
+            <option value="">Seleccione categoría</option>
+            <option value="A">A</option>
+            <option value="B">B</option>
+            <option value="C">C</option>
+        </select>
+
+        <input type="number" id="antiguedad" placeholder="Antigüedad">
+
+        <button onclick="agregarEmpleado()">
+            Agregar Empleado
+        </button>
+    </div>
+
+    <div class="busqueda">
+        <h2>Buscar Empleado</h2>
+
+        <input type="text" id="buscarNombre"
+               placeholder="Ingrese nombre">
+
+        <button onclick="buscarEmpleado()">
+            Buscar
+        </button>
+
+        <div id="resultadoBusqueda"></div>
+    </div>
+
+    <div class="botones">
+        <button onclick="mostrarTodos()">
+            Mostrar Todos
+        </button>
+
+        <button onclick="mostrarCategoriaA()">
+            Mostrar Categoría A
+        </button>
+
+        <button onclick="mostrarNetosMayores()">
+            Netos mayores a $1200
+        </button>
+
+        <button onclick="mostrarAntiguedadMayor6()">
+            Antigüedad mayor a 6 años
+        </button>
+
+        <button onclick="mostrarEstadisticas()">
+            Estadísticas
+        </button>
+    </div>
+
+    <h2>Resultados</h2>
+
+    <table>
+        <thead>
+            <tr>
+                <th>Empleado</th>
+                <th>Cat.</th>
+                <th>Antigüedad</th>
+                <th>Bruto</th>
+                <th>Jubilación</th>
+                <th>Sindicato</th>
+                <th>Obra Social</th>
+                <th>Premio</th>
+                <th>Neto</th>
+            </tr>
+        </thead>
+
+        <tbody id="tablaEmpleados"></tbody>
+    </table>
+
+    <div id="estadisticas"></div>
+</div>
+    <script src="script.js"></script>
+
+</body>
+</html>
